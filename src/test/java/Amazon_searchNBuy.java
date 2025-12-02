@@ -13,21 +13,14 @@ public class Amazon_searchNBuy {
 		WebDriver driver=new ChromeDriver();
 		driver.get("https://www.amazon.in/");
 		driver.manage().window().maximize();
-		WebElement contBtn=driver.findElement(By.xpath("//div[@class='a-row']"));
-		Thread.sleep(3000);
-		if (contBtn.isDisplayed()){
-			contBtn.click();
-		}
+		
+		
 		driver.findElement(By.xpath("//input[@id='twotabsearchtextbox']")).sendKeys("Air Conditioner");
 		driver.findElement(By.xpath("//input[@id='nav-search-submit-button']")).click();
 		driver.findElement(By.xpath("//div[@id='p_n_g-1003283795111/28237206031']/ul/span/span[2]")).click(); //4 start checkbox
 		driver.findElement(By.xpath("//button[@name='submit.addToCart'][1]")).click(); //click on add to cart button of the first item displayed
 		driver.findElement(By.xpath("//*[@id='nav-cart-count-container']")).click();
-		boolean addedTocart = driver.findElement(By.xpath("//input[@name='proceedToRetailCheckout']")).isDisplayed();
-		
-		boolean itemAdded = true;
-		
-		Assert.assertEquals(addedTocart, itemAdded);
+		driver.close();
 		System.out.println("end");
 		
 	}

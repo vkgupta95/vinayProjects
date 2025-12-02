@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-11T17:16:12 IST" name="Default suite" finished-at="2025-11-11T17:16:24 IST" duration-ms="12023">
+  <suite started-at="2025-12-03T01:23:18 IST" name="Default suite" finished-at="2025-12-03T01:23:28 IST" duration-ms="9423">
     <groups>
     </groups>
-    <test started-at="2025-11-11T17:16:12 IST" name="Default test" finished-at="2025-11-11T17:16:24 IST" duration-ms="12023">
+    <test started-at="2025-12-03T01:23:18 IST" name="Default test" finished-at="2025-12-03T01:23:28 IST" duration-ms="9423">
       <class name="Amazon_searchNBuy">
-        <test-method signature="mymethod1()[pri:0, instance:Amazon_searchNBuy@351d00c0]" started-at="2025-11-11T17:16:12 IST" name="mymethod1" finished-at="2025-11-11T17:16:24 IST" duration-ms="11972" status="PASS">
+        <test-method signature="mymethod1()[pri:0, instance:Amazon_searchNBuy@351d00c0]" started-at="2025-12-03T01:23:18 IST" name="mymethod1" finished-at="2025-12-03T01:23:28 IST" duration-ms="9372" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- mymethod1 -->
